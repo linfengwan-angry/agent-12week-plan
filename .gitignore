@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Data & Vector DB local caches
+*.db
+*.sqlite3
+data/raw/
+chroma_db/
+faiss_index/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
