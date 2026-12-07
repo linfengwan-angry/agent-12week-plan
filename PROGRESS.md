@@ -9,6 +9,12 @@
 **本周目标**：装好开发环境 + 完成 3 个实用小脚本 + 建好 GitHub 仓库每天提交 + 3-4 道高频算法题。
 
 ### 每日记录
+- **Day 0 / Day 1 前置（12.06 周日）**：
+  - ✅ 初始化本地 Git 仓库，关联 GitHub 远程仓库（`linfengwan-angry/agent-12week-plan`）并完成首次推送
+  - ✅ 在 `stage1-basics/` 用 `uv` 配好 Python 3.12.10 虚拟环境（`.venv`）
+  - ✅ 动手写出 `stage1-basics/batch_rename.py` 前半部分（目录校验 + `pathlib` 筛选排序文件）并成功跑通
+  - ✅ 记录 3 条踩坑经验到 `BUGLOG.md`
+  - 🔜 下次接着写：`batch_rename.py` 第 3、4 块（`enumerate` 拼新文件名 + `dry_run` 预览与 `rename` 异常处理）+ 刷 LeetCode 1 两数之和
 - **Day 1（12.07 周一）**：待打卡
 - **Day 2（12.08 周二）**：待打卡
 - **Day 3（12.09 周三）**：待打卡
