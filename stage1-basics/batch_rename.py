@@ -9,7 +9,7 @@ def batch_rename(folder: str, prefix: str, dry_run: bool = True) -> None:
     #筛选并排序文件
     files = []
     for item in dir_path.iterdir():
-        if item.is_file():
+        if item.is_file() and not item.name.startswith("."):
             files.append(item)
 
     files.sort()
@@ -36,5 +36,4 @@ def batch_rename(folder: str, prefix: str, dry_run: bool = True) -> None:
     #安全预览与重命名
 
 if __name__ == "__main__":
-    batch_rename("test_files", prefix="doc", dry_run=False)
     batch_rename("test_files", prefix="doc", dry_run=False)
