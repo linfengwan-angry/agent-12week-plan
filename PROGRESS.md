@@ -15,7 +15,12 @@
   - ✅ 动手写出 `stage1-basics/batch_rename.py` 前半部分（目录校验 + `pathlib` 筛选排序文件）并成功跑通
   - ✅ 记录 3 条踩坑经验到 `BUGLOG.md`
   - 🔜 下次接着写：`batch_rename.py` 第 3、4 块（`enumerate` 拼新文件名 + `dry_run` 预览与 `rename` 异常处理）+ 刷 LeetCode 1 两数之和
-- **Day 1（12.07 周一）**：待打卡
+- **Day 1（12.07 周一）**：
+  - ✅ 完成练手脚本 1：`stage1-basics/batch_rename.py`（支持 `dry_run` 预览、重名跳过防覆盖、`OSError` 异常处理，实测通过）
+  - ✅ 完成第 1 道高频算法题：`stage1-basics/lc001_two_sum.py`（LeetCode 1 两数之和，哈希表 $O(n)$ 解法）
+  - ✅ 记录 2 条新踩坑到 `BUGLOG.md`（根目录误跑 `uv run`、Python 3.7 vs 3.12 泛型注解报错）
+  - ✅ 打通 Meta Muse AI 与 GitHub 仓库的同步链路
+  - 🔜 明日计划（Day 2）：练手脚本 2（统计词频 `word_count.py`）+ LeetCode 242 有效的字母异位词
 - **Day 2（12.08 周二）**：待打卡
 - **Day 3（12.09 周三）**：待打卡
 - **Day 4（12.10 周四）**：待打卡
