@@ -16,7 +16,7 @@ def word_count(files:str, top_n:int=10) -> None:
     text = text.lower()
     #去掉标点符号
     for ch in string.punctuation:
-        text.replace(ch," ")
+        text = text.replace(ch," ")
 
     #按空白切分成一个个单词
     words = text.split()
@@ -31,7 +31,9 @@ def word_count(files:str, top_n:int=10) -> None:
 
     #打印前 N 个
     top_words = sorted_words[:top_n]
-    print(f"前{top_n}个最常见的词:",top_words)
+    print(f"前{top_n}个最常见的词:")
+    for rank,(word,count) in enumerate(top_words,start=1):
+        print(f"{rank}.{word}出现了{count}次")
 
 if __name__ == "__main__":
     word_count("sample.txt",top_n=5)

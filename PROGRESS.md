@@ -22,7 +22,7 @@
   - ✅ 打通 Meta Muse AI 与 GitHub 仓库的同步链路
   - 🔜 明日计划（Day 2）：练手脚本 2（统计词频 `word_count.py`）+ LeetCode 242 有效的字母异位词
 - **Day 2（12.08 周二）**：
-  - ✅ 独立完成并默写通关练手脚本 2：`stage1-basics/my_word_count.py` & `RE_word_count.py`（`try/except` 读文件 + 去标点切词 + `Counter` + `sorted` 多条件排序）
+  - ✅ 独立完成并默写通关练手脚本 2：`stage1-basics/my_word_count.py` & `Re_word_count.py`（`try/except` 读文件 + 去标点切词 + `Counter` + `sorted` 多条件排序）
   - ✅ 独立完成第 2 道高频算法题：`stage1-basics/lc242_valid_anagram.py`（LeetCode 242 有效的字母异位词，`Counter` 哈希对比 $O(n)$ 解法）
   - ✅ 建立 `AGENTS.md` 教学与批改规则，并在 `BUGLOG.md` 建立「高频易错点清单」
   - 🔜 明日计划（Day 3）：练手脚本 3（读取 CSV 并做简单汇总 `csv_summary.py`）+ 第 3 道高频算法题（LeetCode 49 字母异位词分组）
