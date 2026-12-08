@@ -28,12 +28,12 @@ def batch_rename(folder: str, prefix: str, dry_run: bool = True) -> None:
                 continue
             try:
                 file.rename(new_path)
-
+                #改名成功才打印
                 print(f"[成功]{file.name} -> {new_name}")
             except OSError as e:
                 print(f"[失败]{file.name}重命名出错:{e}")
 
-    #安全预览与重命名
+
 
 if __name__ == "__main__":
     batch_rename("test_files", prefix="doc", dry_run=False)

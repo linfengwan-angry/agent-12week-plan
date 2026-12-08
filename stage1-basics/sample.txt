@@ -1,0 +1,4 @@
+Python is simple, and Python is powerful for building the modern AI agent.
+With Python and the right tools, the developer can write scripts and test ideas fast.
+Learning Python step by step helps you read the code, fix the bugs, and ship projects.
+The more you practice Python and git, the smoother the workflow becomes!

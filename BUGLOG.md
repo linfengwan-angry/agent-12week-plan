@@ -13,6 +13,17 @@
 
 ---
 
+## 高频易错点清单（多次重复踩过的坑，默写前扫一眼！）
+
+- **`except` 拼成 `expect`**：异常捕获是 `except`（除了），不是 `expect`（期待）。
+- **`.exists()` 漏掉 `s`**：检查路径是否存在永远是 `path.exists()`（带 `s`），不是 `.exist()`。
+- **`from collections import Counter`**：`collections` 带 `s`，且不能直接 `import Counter`（要 `from ... import ...`）。
+- **脚本入口写不全**：固定写法是 **`if __name__ == "__main__":`**（注意 `if`、双等号 `==`、双下划线 `__main__`、行尾冒号 `:` 四要素缺一不可）。
+- **`sorted(...)` 当成方法调用**：`sorted(...)` 是全局内置函数（像 `print()`、`len()`），直接写 `sorted(counts.items(), ...)`，不能写 `counts.sorted(...)`。
+- **改完代码忘保存**：运行前确认编辑器标签页没有未保存小圆点（或开启 `File -> Auto Save`）。
+
+---
+
 ## 记录列表
 
 ### [2026-12-06] 在用户主目录误执行 `git init` 导致 `git status` 刷屏报错
