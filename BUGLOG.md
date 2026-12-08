@@ -21,6 +21,7 @@
 - **脚本入口写不全**：固定写法是 **`if __name__ == "__main__":`**（注意 `if`、双等号 `==`、双下划线 `__main__`、行尾冒号 `:` 四要素缺一不可）。
 - **`sorted(...)` 当成方法调用**：`sorted(...)` 是全局内置函数（像 `print()`、`len()`），直接写 `sorted(counts.items(), ...)`，不能写 `counts.sorted(...)`。
 - **改完代码忘保存**：运行前确认编辑器标签页没有未保存小圆点（或开启 `File -> Auto Save`）。
+- **语句结尾漏写冒号 `:`**：`if`、`elif`、`else`、`for`、`def`、`try`、`except` 结尾必须带冒号 `:`，否则报 `SyntaxError: expected ':'`。
 
 ---
 
