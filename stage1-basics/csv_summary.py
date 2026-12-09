@@ -42,8 +42,13 @@ def csv_summary(files):
         print(f"有效数量{len( able_score)}、总和{sum( able_score)}、"
           f"平均值（总和除以有效数量）{sum( able_score)/len( able_score)}、"
           f"最大值{max( able_score)}、最小值{min( able_score)}")
+    else:
+        print("没有有效分数，无法计算汇总")
 
 
 
 if __name__ == "__main__":
+    if len(sys.argv) < 2:
+        print("用法：python csv_summary.py sample.csv")
+        sys.exit(1)
     csv_summary(sys.argv[1])

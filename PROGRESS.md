@@ -26,7 +26,13 @@
   - ✅ 独立完成第 2 道高频算法题：`stage1-basics/lc242_valid_anagram.py`（LeetCode 242 有效的字母异位词，`Counter` 哈希对比 $O(n)$ 解法）
   - ✅ 建立 `AGENTS.md` 教学与批改规则，并在 `BUGLOG.md` 建立「高频易错点清单」
   - 🔜 明日计划（Day 3）：练手脚本 3（读取 CSV 并做简单汇总 `csv_summary.py`）+ 第 3 道高频算法题（LeetCode 49 字母异位词分组）
-- **Day 3（12.09 周三）**：待打卡
+- **Day 3（12.09 周三）**：已打卡
+  - ✅ 独立完成练手脚本 3：`stage1-basics/csv_summary.py`（`sys.argv` 参数校验 + `csv.DictReader` 读 CSV + `ValueError` 跳过脏数据 + 空列表兜底与汇总统计）
+  - ✅ 独立完成第 3 道高频算法题：`stage1-basics/lc049_group_anagrams.py`（LeetCode 49 字母异位词分组，排序字符串作字典 key 分组）
+  - 📝 **今日自己先写 & 排坑复盘**：
+    - `csv_summary.py` 先自己搭出 5 步骨架，卡在 `with open` 作用域外遍历 `reader`、列表里存了原字符串而非 `float` 转换值、以及不带参数时 `sys.argv[1]` 越界；批改后移入 `with` 块、`append(val)` 并补齐 `len(sys.argv) < 2` 和 `else` 空列表提示，全部跑通。
+    - `lc049_group_anagrams.py` 一开始自己尝试双层循环 + `Counter`，卡在 `range` 用错冒号及重复分组问题；改用单层循环 + `"".join(sorted(word))` 做字典 key + `list(groups.values())` 后顺利跑通，并理解了 `join` 和 `values()` 原理。
+  - 🔜 明日计划（Day 4）：补齐 `stage1-basics/README.md`（把 3 个脚本的使用方法写清）+ 复习 Python 类（`class`）基础 + 选刷第 4 道数组/哈希题（或预装下周要用的 Apifox）
 - **Day 4（12.10 周四）**：待打卡
 - **Day 5（12.11 周五）**：待打卡
 - **Day 6（12.12 周六）**：待打卡
