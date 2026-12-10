@@ -33,7 +33,12 @@
     - `csv_summary.py` 先自己搭出 5 步骨架，卡在 `with open` 作用域外遍历 `reader`、列表里存了原字符串而非 `float` 转换值、以及不带参数时 `sys.argv[1]` 越界；批改后移入 `with` 块、`append(val)` 并补齐 `len(sys.argv) < 2` 和 `else` 空列表提示，全部跑通。
     - `lc049_group_anagrams.py` 一开始自己尝试双层循环 + `Counter`，卡在 `range` 用错冒号及重复分组问题；改用单层循环 + `"".join(sorted(word))` 做字典 key + `list(groups.values())` 后顺利跑通，并理解了 `join` 和 `values()` 原理。
   - 🔜 明日计划（Day 4）：补齐 `stage1-basics/README.md`（把 3 个脚本的使用方法写清）+ 复习 Python 类（`class`）基础 + 选刷第 4 道数组/哈希题（或预装下周要用的 Apifox）
-- **Day 4（12.10 周四）**：待打卡
+- **Day 4（12.10 周四）**：已打卡
+  - ✅ 补齐 `stage1-basics/README.md`（写清 3 个实用脚本的用途、运行方式、输入输出示例与算法练习清单）
+  - ✅ 复习 Python 类基础：独立写出 `stage1-basics/student_demo.py`（`Student` 类、`__init__`、`info_show` 与小改动练习 `is_pass()`，顺手踩坑并掌握了方法调用必须加 `()`）
+  - ✅ 完成第 4 道高频算法题：`stage1-basics/lc217_contains_duplicate.py`（LeetCode 217 存在重复元素，零语法错误一遍写通，用 `set` 去重对比长度）
+  - 🎉 **第 1 周核心编码任务（3 个实用脚本 + 4 道高频算法题 + Python 基础复习 + README）已全部达标！**
+  - 🔜 接下来（Day 5 / 周末）：安装剩余工具（Apifox、Docker Desktop）+ 复习默写巩固，准备开启第 2 周 FastAPI！
 - **Day 5（12.11 周五）**：待打卡
 - **Day 6（12.12 周六）**：待打卡
 - **Day 7（12.13 周日）**：待打卡

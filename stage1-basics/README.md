@@ -13,34 +13,74 @@ uv run python --version
 
 ---
 
-## 脚本清单
+## 实用脚本清单
 
 ### 1. `batch_rename.py` — 批量重命名文件
 
-**功能说明**：
-- 扫描指定目录下的普通文件（自动跳过子文件夹和以 `.` 开头的隐藏文件），按文件名排序后统一重命名为 `前缀_001.原后缀` 格式（例如 `doc_001.txt`）。
-- 重命名前会检查目标文件是否已存在，若已存在则自动跳过，避免覆盖已有文件。
-- 使用 `try ... except OSError` 捕获权限或文件占用异常，防止单个文件失败导致整个脚本中断。
-
-**运行方式**：
-
-```powershell
-cd stage1-basics
-uv run python batch_rename.py
-```
-
-**关于 `dry_run`（预览模式 / `--dry-run` 思路）**：
-- `batch_rename(folder, prefix, dry_run=True)` 默认开启 `dry_run=True`（预览模式）。
-- **预览模式（`dry_run=True`）**：只会在终端打印 `[预览] 旧文件名 -> 新文件名`，**不会真正修改硬盘上的文件**，用于批量改名前确认规则无误、防止误操作。
-- **执行模式（`dry_run=False`）**：确认预览结果无误后，将 `__main__` 中的 `dry_run` 改为 `False` 再运行，才会真正执行重命名。
+- **用途**：扫描指定目录下的普通文件（自动跳过子文件夹和以 `.` 开头的隐藏文件），按文件名排序后统一重命名为 `前缀_001.原后缀` 格式（例如 `doc_001.txt`），重名自动跳过防覆盖，并捕获 `OSError` 异常。
+- **输入**：目标文件夹路径（如 `test_files`）、新文件前缀（如 `doc`）、是否预览模式（`dry_run=True/False`）。
+- **运行方式**：
+  ```powershell
+  cd stage1-basics
+  uv run python batch_rename.py
+  ```
+- **输出示例**：
+  ```text
+  找到的文件: [WindowsPath('test_files/doc_001.txt'), WindowsPath('test_files/doc_002.txt'), WindowsPath('test_files/doc_003.txt')]
+  [跳过] 目标文件已存在:doc_001.txt
+  ```
+- **关于 `dry_run`（预览模式）**：`dry_run=True` 时只打印 `[预览] 旧名 -> 新名`，不改动磁盘文件；确认无误后改为 `False` 再真正重命名。
 
 ---
 
-### 2. `lc001_two_sum.py` — 算法练习（LeetCode 1. 两数之和）
+### 2. `word_count.py`（及独立默写版 `Re_word_count.py`）— 统计英文词频
 
-哈希表（`dict`）$O(n)$ 解法练习。
+- **用途**：读取英文 `.txt` 文件，全转小写、去除标点符号、按空白切词，使用 `collections.Counter` 统计词频，按**次数从多到少、次数相同时按字母 A→Z** 排序并输出前 N 个高频词；文件不存在时通过 `try/except FileNotFoundError` 友好提示。
+- **输入**：文本文件路径（如 `sample.txt`）及可选参数 `--top N`（默认 10）。
+- **运行方式**：
+  ```powershell
+  cd stage1-basics
+  uv run python word_count.py sample.txt --top 5
+  # 独立默写版：
+  uv run python Re_word_count.py
+  ```
+- **输出示例**：
+  ```text
+  前5个最常见的词:
+  1.the出现了8次
+  2.and出现了5次
+  3.python出现了5次
+  4.is出现了2次
+  5.step出现了2次
+  ```
 
-```powershell
-cd stage1-basics
-uv run python lc001_two_sum.py
-```
+---
+
+### 3. `csv_summary.py` — 读取 CSV 并做简单汇总
+
+- **用途**：通过命令行参数接收 CSV 文件路径，使用 `csv.DictReader` 解析表头和每行数据，打印总行数和列名，并对 `score` 数值列计算**有效数量、总和、平均值、最大值、最小值**；遇到空值或非数字（如 `@`）通过 `try/except ValueError` 自动跳过并提示；缺少参数或文件不存在时给出友好提示。
+- **输入**：命令行传入的 CSV 文件路径（如 `sample.csv`，包含 `name,score` 两列）。
+- **运行方式**：
+  ```powershell
+  cd stage1-basics
+  uv run python csv_summary.py sample.csv
+  ```
+- **输出示例**：
+  ```text
+  数值非法，自动跳过
+  数值非法，自动跳过
+  总共5行数据,列名如下： ['name', 'score']
+  有效数量3、总和12.0、平均值（总和除以有效数量）4.0、最大值5.0、最小值3.0
+  ```
+
+---
+
+## 算法与语法练习
+
+| 文件 | 内容 | 运行命令 |
+| :--- | :--- | :--- |
+| `lc001_two_sum.py` | LeetCode 1. 两数之和（哈希表） | `uv run python lc001_two_sum.py` |
+| `lc242_valid_anagram.py` | LeetCode 242. 有效的字母异位词（`Counter`） | `uv run python lc242_valid_anagram.py` |
+| `lc049_group_anagrams.py` | LeetCode 49. 字母异位词分组（排序作字典 key） | `uv run python lc049_group_anagrams.py` |
+| `lc217_contains_duplicate.py` | LeetCode 217. 存在重复元素（`set` 去重判重） | `uv run python lc217_contains_duplicate.py` |
+| `student_demo.py` | Python 类基础练习（`Student` 类、`__init__`、方法） | `uv run python student_demo.py` |
