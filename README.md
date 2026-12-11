@@ -12,7 +12,7 @@ agent-12week-plan/
 ├── stage1-basics/       # 第 1-3 周：Python 脚本、FastAPI 服务、Docker
 ├── stage2-agent-basics/ # 第 4-6 周：LLM API、结构化输出、原生 ReAct、LangGraph
 ├── stage3-rag-agent/    # 第 7-9 周：项目一 知识库问答 Agent
-└── stage4-project2/     # 第 10-12 周：项目二 多步规划 Agent + 简历与投递复盘
+└── stage4-project2/     # 第 10-12 周：项目二 多步规划型论文阅读 Agent（LangGraph）+ 简历与投递复盘
 ```
 
 ## 使用方式

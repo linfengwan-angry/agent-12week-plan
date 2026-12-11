@@ -22,6 +22,7 @@
 - **`sorted(...)` 当成方法调用**：`sorted(...)` 是全局内置函数（像 `print()`、`len()`），直接写 `sorted(counts.items(), ...)`，不能写 `counts.sorted(...)`。
 - **改完代码忘保存**：运行前确认编辑器标签页没有未保存小圆点（或开启 `File -> Auto Save`）。
 - **语句结尾漏写冒号 `:`**：`if`、`elif`、`else`、`for`、`def`、`try`、`except` 结尾必须带冒号 `:`，否则报 `SyntaxError: expected ':'`。
+- **执行命令前没看当前路径**：新开终端默认停在 `C:\Users\86182>`，直接敲 `git` 或 `uv run` 会报错；跑 `git` 要在 `agent-12week-plan>`，跑脚本要在 `stage1-basics>`。
 
 ---
 
