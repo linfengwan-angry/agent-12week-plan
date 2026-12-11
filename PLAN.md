@@ -23,7 +23,7 @@
 ## 阶段一 · 第 1-3 周：把地基打到能干活
 
 ### 第 1 周 · Python 写顺（产出：3 个小脚本）
-- [ ] 安装工具清单：Python 3.11+、VS Code、Git、Docker Desktop、Postman/Apifox
+- [x] 安装工具清单：Python 3.11+、VS Code、Git、Docker Desktop、Postman/Apifox
 - [x] 复习：函数、类、列表/字典、文件读写、异常处理、虚拟环境与 pip/uv
 - [x] 练手脚本 1：批量重命名文件
 - [x] 练手脚本 2：统计词频

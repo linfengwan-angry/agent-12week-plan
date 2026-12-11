@@ -39,8 +39,14 @@
   - ✅ 完成第 4 道高频算法题：`stage1-basics/lc217_contains_duplicate.py`（LeetCode 217 存在重复元素，零语法错误一遍写通，用 `set` 去重对比长度）
   - 🎉 **第 1 周核心编码任务（3 个实用脚本 + 4 道高频算法题 + Python 基础复习 + README）已全部达标！**
   - 🔜 接下来（Day 5 / 周末）：安装剩余工具（Apifox、Docker Desktop）+ 复习默写巩固，准备开启第 2 周 FastAPI！
-- **Day 5（12.11 周五）**：待打卡
+- **Day 5（12.11 周五）**：已打卡
   - 📌 **2026-12-11 方向决策记录**：项目二确定改为 **多步规划型论文阅读 Agent**（LangGraph 拆节点：研究问题 → 拆计划 → 搜论文 → 抓取 → 提取关键信息 → 横向对比 → 生成综述表格，复用项目一文档处理，5 篇论文人工核对评测），原因是为了与项目一（RAG 知识库问答）拉开区分，重点展示多步规划、工具调用、可追踪日志与失败处理能力。
+  - ✅ **环境全部配齐并验证通过**：
+    - 安装 **Apifox**（2.8.55），成功发送 `GET https://httpbin.org/get` 返回 `200` 与 JSON；
+    - 开启 **WSL2** 并安装 **Docker Desktop**（29.10.1），实测运行 `docker run hello-world` 输出 `Hello from Docker!`。
+  - ✅ **第 1 周闭卷默写巩固**：不看原代码重写 `stage1-basics/Re_csv_summary.py` 与 `stage1-basics/Re_lc217_contains_duplicate.py` 并全部跑通（高频易错点 `except`、冒号、`__main__` 零失误；踩坑 `csv.DictReader(file)` 传错文件名字符串导致 `KeyError`，已记入 `BUGLOG.md`）。
+  - ✅ **预习第 2 周 FastAPI 基础概念**（是什么、最小接口长什么样、为什么学）。
+  - 🎉 **第 1 周清单 7/7 全部达标！** 下周正式开启 **第 2 周 · FastAPI 做接口**。
 - **Day 6（12.12 周六）**：待打卡
 - **Day 7（12.13 周日）**：待打卡
 

@@ -57,3 +57,9 @@
 - **排查过程**：该报错出现在 Python 3.8 及以下版本（不支持直接写 `list[int]` 泛型注解，Python 3.9+ 才原生支持）。原因是直接点了编辑器默认运行按钮，调用了系统全局的旧版 Python 3.7.8，而非项目里的 3.12 虚拟环境。
 - **解决方案**：在 `stage1-basics` 目录的终端里改用 `uv run python lc001_two_sum.py` 执行，走 `.venv` 中的 Python 3.12。
 - **可复用经验**：以后统一在对应项目目录的终端用 `uv run python xxx.py` 运行脚本，避免编辑器误调系统旧版 Python。
+
+### [2026-12-11] `csv.DictReader` 误传文件名字符串导致 `KeyError: 'score'`
+- **现象**：运行 `Re_csv_summary.py sample.csv` 时在 `row["score"]` 报 `KeyError: 'score'`。
+- **排查过程**：检查 `with open(file, ...) as f:` 下方的代码，发现写成了 `csv.DictReader(file)`（传入了文件名字符串 `"sample.csv"`，而不是打开后的文件对象 `f`），导致 `DictReader` 把文件名字符串逐字符当成了表格行，列名变成了 `'s'`。
+- **解决方案**：改为 `csv.DictReader(f)`，传入 `open(...)` 返回的文件对象。
+- **可复用经验**：`with open(filename) as f:` 中，`filename` 只是路径字符串，真正用来读写内容的是后面的文件对象 `f`。
