@@ -47,7 +47,11 @@
   - ✅ **第 1 周闭卷默写巩固**：不看原代码重写 `stage1-basics/Re_csv_summary.py` 与 `stage1-basics/Re_lc217_contains_duplicate.py` 并全部跑通（高频易错点 `except`、冒号、`__main__` 零失误；踩坑 `csv.DictReader(file)` 传错文件名字符串导致 `KeyError`，已记入 `BUGLOG.md`）。
   - ✅ **预习第 2 周 FastAPI 基础概念**（是什么、最小接口长什么样、为什么学）。
   - 🎉 **第 1 周清单 7/7 全部达标！** 下周正式开启 **第 2 周 · FastAPI 做接口**。
-- **Day 6（12.12 周六）**：待打卡
+- **Day 6（12.12 周六）**：已打卡
+  - ✅ 给 `stage1-basics/batch_rename.py` 接入 `argparse`，支持命令行传入目标目录和 `--dry-run` 开关，不再在入口写死 `dry_run=False`，验证通过。
+  - ✅ 修正 `stage1-basics/README.md` 中词频脚本名称与参数说明（改为 `my_word_count.py` / `Re_word_count.py`，去掉不存在的 `--top`），并同步更新 `batch_rename.py` 的命令行跑法。
+  - ✅ 独立完成第 5 道高频算法题：`stage1-basics/lc125_valid_palindrome.py`（LeetCode 125 验证回文串，`isalnum()` + `lower()` 清洗后用切片 `[::-1]` 正反对比，两组用例全部跑通）。
+  - 📝 **今日排坑复盘**：`argparse` 练习时曾把 `args.folder` 误写进 `def` 函数定义里，理清了“定义函数 vs 调用函数”的区别；写 `lc125` 时遇到整体多缩进、漏冒号、中文冒号 `：`、`.lower()` 未存返回值，逐一排查修好并记入 `BUGLOG.md`。
 - **Day 7（12.13 周日）**：待打卡
 
 ### 第 1 周周记

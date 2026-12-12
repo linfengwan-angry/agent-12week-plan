@@ -1,4 +1,6 @@
 from pathlib import Path
+import argparse
+
 
 def batch_rename(folder: str, prefix: str, dry_run: bool = True) -> None:
     #检查目录
@@ -36,4 +38,9 @@ def batch_rename(folder: str, prefix: str, dry_run: bool = True) -> None:
 
 
 if __name__ == "__main__":
-    batch_rename("test_files", prefix="doc", dry_run=False)
+
+    parser = argparse.ArgumentParser(description="批量重命名文件")
+    parser.add_argument("folder", help="目标文件夹路径")
+    parser.add_argument("--dry-run", action="store_true", help="只预览不实际重命名")
+    args = parser.parse_args()
+    batch_rename(args.folder, prefix = "doc",dry_run=args.dry_run)
